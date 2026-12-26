@@ -1,0 +1,15 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Server's old Git history backup
+server/.git_backup/
